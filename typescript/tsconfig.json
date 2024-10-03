@@ -29,7 +29,7 @@
         "noUncheckedIndexedAccess": true,
         "exactOptionalPropertyTypes": true,
         "useUnknownInCatchVariables": true,
-        "noImplicitOverride": true,
+        "noImplicitOverride": true
 
         // "paths": {
         //     "~/*": ["./src/*"]
